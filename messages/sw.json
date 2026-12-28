@@ -1,0 +1,203 @@
+{
+  "nav": {
+    "home": "Nyumbani",
+    "services": "Huduma",
+    "work": "Kazi",
+    "studio": "Studio",
+    "reviews": "Maoni",
+    "about": "Kuhusu",
+    "contact": "Wasiliana",
+    "book": "Weka nafasi",
+    "call": "Piga simu",
+    "whatsapp": "WhatsApp"
+  },
+  "langPopup": {
+    "title": "Choose your language",
+    "subtitle": "Chagua lugha yako",
+    "english": "English",
+    "swahili": "Kiswahili"
+  },
+  "hero": {
+    "eyebrow": "Kajim Events LTD · Muthaiga, Nairobi · Tuko wazi masaa 24",
+    "headline": "Hadithi, zilizopigwa vizuri.",
+    "subline": "Studio ya podcast. Video ya sinema. Upigaji picha. Kutuma moja kwa moja. Filamu za kumbukumbu. Uzalishaji kamili wa hafla, chini ya paa moja Muthaiga.",
+    "ctaBook": "Weka nafasi ya kupiga",
+    "ctaWork": "Tazama kazi",
+    "trustRating": "5.0★ Google",
+    "trustReviews": "Maoni 20",
+    "trustHours": "Tuko wazi masaa 24"
+  },
+  "services": {
+    "title": "Paa moja. Kila hadithi.",
+    "subtitle": "Kutoka podcast kwenye studio yetu Muthaiga hadi ufikiaji kamili wa hafla kote Kenya.",
+    "viewAll": "Tazama huduma zote",
+    "bookThis": "Weka nafasi ya huduma hii",
+    "podcast": {
+      "name": "Uzalishaji wa Podcast na Studio",
+      "desc": "Kamera tatu, kurekodi sauti, kuhariri, sanaa ya jalada, na kuchapisha kwenye Spotify na YouTube."
+    },
+    "video": {
+      "name": "Upigaji Video na Kutuma Moja kwa Moja",
+      "desc": "Hafla, harusi, uzalishaji, na mikusanyiko ya kijamii, vimekamatwa kwa ubora wa sinema na kutumwa moja kwa moja."
+    },
+    "photography": {
+      "name": "Upigaji Picha",
+      "desc": "Picha za watu, hafla, biashara, na mtindo wa maisha."
+    },
+    "documentaries": {
+      "name": "Filamu za Kumbukumbu na Heshima",
+      "desc": "Usimulizi wa hadithi kupitia mahojiano unaohifadhi urithi na kuheshimu maisha."
+    },
+    "corporate": {
+      "name": "Ufikiaji wa Kampuni na Mashirika",
+      "desc": "Mikutano, uzinduzi, hadithi za CSR, na filamu za chapa."
+    },
+    "funeral": {
+      "name": "Ufikiaji wa Mazishi kwa Heshima",
+      "desc": "Nyaraka za kitaalamu na zenye hisia za ibada za ukumbusho na heshima."
+    },
+    "music": {
+      "name": "Kurekodi Muziki na Sauti",
+      "desc": "Vipindi vya studio, kuchanganya, na kukamilisha."
+    },
+    "events": {
+      "name": "Kupanga na Kuratibu Hafla",
+      "desc": "Upangaji kamili, ziara za maeneo, na uratibu wa siku ya hafla."
+    },
+    "sound": {
+      "name": "Sauti ya PA, Skrini za LED na DJ",
+      "desc": "Mifumo ya kitaalamu ya sauti, skrini za LED, na huduma za DJ."
+    },
+    "mc": {
+      "name": "MC, Wahudumu na Uendeshaji",
+      "desc": "MC Jimmie Kajim na timu kusimamia hafla yako kutoka mwanzo hadi mwisho."
+    }
+  },
+  "studio": {
+    "eyebrow": "Studio",
+    "title": "Sauti yako inastahili chumba kilichojengwa kwa ajili yake.",
+    "body": "Ingia kwenye studio yetu Muthaiga. Kamera tatu, sauti ya kitaalamu, mwanga unaovutia, na timu inayoshughulikia kila kitu kuanzia kurekodi hadi kuchapisha.",
+    "features": {
+      "1": "Seti ya podcast ya kamera tatu",
+      "2": "Kurekodi na kuhariri sauti ya kitaalamu",
+      "3": "Mwanga wa kitaalamu",
+      "4": "Kuchapisha kwenye Spotify na YouTube",
+      "5": "Msaada wa kuhariri"
+    },
+    "quote": "Nafasi ni ya kitaalamu, imepangwa vizuri, na imeundwa kwa ajili ya uzalishaji wa hali ya juu. Ya kiwango cha dunia na mwanga wa kitaalamu, kamera, na msaada wa kuhariri.",
+    "quoteAuthor": "Grace Titus · Maoni ya Google",
+    "cta": "Weka nafasi ya studio"
+  },
+  "work": {
+    "title": "Kazi teule.",
+    "subtitle": "Kutoka studio na uwandani: podcast, harusi, kampuni, filamu za kumbukumbu, hafla.",
+    "cta": "Tazama kazi zote",
+    "filterAll": "Zote"
+  },
+  "reviews": {
+    "title": "Tumepimwa 5.0 kwenye Google.",
+    "subtitle": "Maoni 20 kutoka kwa wateja kote Nairobi.",
+    "cta": "Soma maoni yote"
+  },
+  "about": {
+    "eyebrow": "Kuhusu Kajim Events",
+    "title": "Kampuni ya uzalishaji wa ubunifu Muthaiga.",
+    "body": "Kajim Events LTD ni kampuni ya kwanza ya uzalishaji wa ubunifu na hafla nchini Kenya, inayotoa uzalishaji wa video wa kitaalamu, filamu za kumbukumbu, huduma za kampuni, ufikiaji wa hafla, kutuma moja kwa moja, na upigaji picha. Tuko Muthaiga North Rd, Nairobi, na tuko wazi masaa 24.",
+    "founderLabel": "Mwanzilishi na MC Mkuu",
+    "founderName": "MC Jimmie Kajim"
+  },
+  "contact": {
+    "title": "Tuambie hadithi yako.",
+    "subtitle": "Tarehe, mahali, idadi ya wageni, au wazo tu. Tunachukua kutoka hapo.",
+    "phone": "Simu",
+    "whatsapp": "WhatsApp",
+    "email": "Barua pepe",
+    "studioEmail": "Barua pepe ya studio",
+    "address": "Anwani",
+    "hours": "Masaa",
+    "formTitle": "Tuma ujumbe",
+    "formSubtitle": "Jaza hii na tutafungua WhatsApp na ujumbe wako ukiwa tayari kutuma."
+  },
+  "form": {
+    "name": "Jina lako",
+    "phone": "Nambari ya simu",
+    "email": "Barua pepe (hiari)",
+    "eventType": "Aina ya hafla",
+    "eventTypePlaceholder": "Chagua aina ya hafla",
+    "date": "Tarehe (hiari)",
+    "location": "Mahali (hiari)",
+    "guests": "Idadi ya wageni (hiari)",
+    "message": "Tuambie kuhusu hafla yako",
+    "messagePlaceholder": "mf. Uzinduzi wa podcast kwa wageni 2, chakula cha jioni cha kampuni kwa 80, ufikiaji wa harusi...",
+    "submit": "Tuma kwa WhatsApp",
+    "orCall": "Unapendelea kuzungumza? Piga",
+    "sent": "WhatsApp imefunguliwa kwenye kichupo kipya. Bonyeza tuma na tutawasiliana.",
+    "errors": {
+      "name": "Tafadhali ingiza jina lako",
+      "phone": "Tafadhali ingiza nambari sahihi ya simu",
+      "eventType": "Tafadhali chagua aina ya hafla",
+      "message": "Tafadhali tuambie kuhusu hafla yako"
+    },
+    "types": {
+      "podcast": "Podcast",
+      "video": "Upigaji video",
+      "photography": "Upigaji picha",
+      "documentary": "Filamu ya kumbukumbu / heshima",
+      "corporate": "Kampuni / Shirika",
+      "funeral": "Ufikiaji wa mazishi",
+      "music": "Muziki / Sauti",
+      "event": "Uzalishaji wa hafla",
+      "other": "Kitu kingine"
+    }
+  },
+  "quote": {
+    "title": "Weka nafasi ya kupiga.",
+    "subtitle": "Tuambie kuhusu hafla yako na tutajibu ndani ya saa moja.",
+    "points": {
+      "1": "Tumepimwa 5.0 kwenye Google",
+      "2": "Tuko wazi masaa 24 Muthaiga",
+      "3": "Timu moja kwa kila aina",
+      "4": "Studio ya podcast · Filamu · Picha · Hafla"
+    }
+  },
+  "pages": {
+    "services": {
+      "title": "Huduma",
+      "subtitle": "Kila tunachopiga, kuzalisha, na kusimamia, chini ya paa moja."
+    },
+    "work": {
+      "title": "Kazi",
+      "subtitle": "Uteuzi kutoka studio na uwandani."
+    },
+    "studio": {
+      "title": "Studio",
+      "subtitle": "Muthaiga North Rd, Nairobi · Tuko wazi masaa 24."
+    },
+    "reviews": {
+      "title": "Maoni",
+      "subtitle": "5.0★ kutoka maoni 20 ya Google."
+    },
+    "about": {
+      "title": "Kuhusu",
+      "subtitle": "Kampuni ya uzalishaji wa ubunifu Muthaiga."
+    },
+    "contact": {
+      "title": "Wasiliana",
+      "subtitle": "Tuambie kuhusu hafla yako."
+    },
+    "quote": {
+      "title": "Weka nafasi ya kupiga",
+      "subtitle": "Tuambie kuhusu hafla yako na tutajibu ndani ya saa moja."
+    }
+  },
+  "footer": {
+    "tagline": "Hafla Yako, Kito Chetu.",
+    "contact": "Wasiliana",
+    "hours": "Masaa",
+    "address": "Anwani",
+    "follow": "Tufuate",
+    "quickLinks": "Gundua",
+    "rights": "Haki zote zimehifadhiwa.",
+    "madeIn": "Muthaiga, Nairobi · Tuko wazi masaa 24"
+  }
+}

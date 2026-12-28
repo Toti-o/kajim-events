@@ -1,0 +1,203 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "work": "Work",
+    "studio": "Studio",
+    "reviews": "Reviews",
+    "about": "About",
+    "contact": "Contact",
+    "book": "Book a shoot",
+    "call": "Call",
+    "whatsapp": "WhatsApp"
+  },
+  "langPopup": {
+    "title": "Choose your language",
+    "subtitle": "Chagua lugha yako",
+    "english": "English",
+    "swahili": "Kiswahili"
+  },
+  "hero": {
+    "eyebrow": "Kajim Events LTD · Muthaiga, Nairobi · Open 24 Hours",
+    "headline": "Stories, shot properly.",
+    "subline": "Podcast studio. Cinematic video. Photography. Live streaming. Documentaries. Full event production, all under one roof in Muthaiga.",
+    "ctaBook": "Book a shoot",
+    "ctaWork": "See the work",
+    "trustRating": "5.0★ Google",
+    "trustReviews": "20 reviews",
+    "trustHours": "Open 24 hours"
+  },
+  "services": {
+    "title": "One roof. Every story.",
+    "subtitle": "From a podcast in our Muthaiga studio to full-scale event coverage across Kenya.",
+    "viewAll": "View all services",
+    "bookThis": "Book this service",
+    "podcast": {
+      "name": "Podcast Production & Studio",
+      "desc": "3-camera set, audio recording, editing, cover art, and publishing to Spotify and YouTube."
+    },
+    "video": {
+      "name": "Videography & Live Streaming",
+      "desc": "Events, weddings, productions, and social gatherings, captured in cinematic detail and streamed live."
+    },
+    "photography": {
+      "name": "Photography",
+      "desc": "Portraits, events, commercial, and lifestyle coverage."
+    },
+    "documentaries": {
+      "name": "Documentaries & Tribute Films",
+      "desc": "Interview-led storytelling that preserves legacies and honours lives."
+    },
+    "corporate": {
+      "name": "Corporate & NGO Coverage",
+      "desc": "Conferences, launches, CSR stories, and brand films."
+    },
+    "funeral": {
+      "name": "Dignified Funeral Coverage",
+      "desc": "Sensitive, professional documentation of memorial services and tributes."
+    },
+    "music": {
+      "name": "Music & Audio Recording",
+      "desc": "Studio sessions, mixing, and mastering."
+    },
+    "events": {
+      "name": "Event Planning & Coordination",
+      "desc": "Full-scale planning, site visits, and on-the-day coordination."
+    },
+    "sound": {
+      "name": "PA Sound, LED Panels & DJ",
+      "desc": "Professional sound systems, LED screens, and DJ services."
+    },
+    "mc": {
+      "name": "MC, Hypemen & Hosting",
+      "desc": "MC Jimmie Kajim and crew to host your event from start to finish."
+    }
+  },
+  "studio": {
+    "eyebrow": "The Studio",
+    "title": "Your voice deserves a room built for it.",
+    "body": "Step into our Muthaiga studio. Three cameras, broadcast audio, lighting that flatters, and a team that handles everything from recording to publishing.",
+    "features": {
+      "1": "3-camera podcast set",
+      "2": "Broadcast audio recording & editing",
+      "3": "Professional lighting",
+      "4": "Publishing to Spotify & YouTube",
+      "5": "Editing support"
+    },
+    "quote": "The space is professional, well-organized, and designed for high-quality productions. World-class with professional lighting, cameras, and editing support.",
+    "quoteAuthor": "Grace Titus · Google Review",
+    "cta": "Book the studio"
+  },
+  "work": {
+    "title": "Selected work.",
+    "subtitle": "From the studio and the field: podcast, weddings, corporate, documentaries, events.",
+    "cta": "View full portfolio",
+    "filterAll": "All"
+  },
+  "reviews": {
+    "title": "Rated 5.0 on Google.",
+    "subtitle": "20 reviews from clients across Nairobi.",
+    "cta": "Read all reviews"
+  },
+  "about": {
+    "eyebrow": "About Kajim Events",
+    "title": "A creative production house in Muthaiga.",
+    "body": "Kajim Events LTD is a premier creative production and events company in Kenya, offering professional video production, documentaries, corporate services, event coverage, live streaming, and photography. We are based at Muthaiga North Rd, Nairobi, and we are open 24 hours.",
+    "founderLabel": "Founder & Lead MC",
+    "founderName": "MC Jimmie Kajim"
+  },
+  "contact": {
+    "title": "Tell us your story.",
+    "subtitle": "Date, place, guest count, or just the idea. We take it from there.",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "studioEmail": "Studio email",
+    "address": "Address",
+    "hours": "Hours",
+    "formTitle": "Send a message",
+    "formSubtitle": "Fill this out and we'll open WhatsApp with your message ready to send."
+  },
+  "form": {
+    "name": "Your name",
+    "phone": "Phone number",
+    "email": "Email (optional)",
+    "eventType": "Event type",
+    "eventTypePlaceholder": "Pick an event type",
+    "date": "Date (optional)",
+    "location": "Location (optional)",
+    "guests": "Guest count (optional)",
+    "message": "Tell us about your event",
+    "messagePlaceholder": "e.g. Podcast launch for 2 guests, corporate dinner for 80, wedding coverage...",
+    "submit": "Send on WhatsApp",
+    "orCall": "Prefer to talk? Call",
+    "sent": "WhatsApp opened in a new tab. Hit send and we'll be in touch.",
+    "errors": {
+      "name": "Please enter your name",
+      "phone": "Please enter a valid phone number",
+      "eventType": "Please pick an event type",
+      "message": "Please tell us about your event"
+    },
+    "types": {
+      "podcast": "Podcast",
+      "video": "Videography",
+      "photography": "Photography",
+      "documentary": "Documentary / Tribute film",
+      "corporate": "Corporate / NGO",
+      "funeral": "Funeral coverage",
+      "music": "Music / Audio",
+      "event": "Event production",
+      "other": "Something else"
+    }
+  },
+  "quote": {
+    "title": "Book a shoot.",
+    "subtitle": "Tell us about your event and we'll reply within the hour.",
+    "points": {
+      "1": "Rated 5.0 on Google",
+      "2": "Open 24 hours in Muthaiga",
+      "3": "One crew for every format",
+      "4": "Podcast studio · Film · Photo · Events"
+    }
+  },
+  "pages": {
+    "services": {
+      "title": "Services",
+      "subtitle": "Everything we shoot, produce, and host, under one roof."
+    },
+    "work": {
+      "title": "Work",
+      "subtitle": "A selection from the studio and the field."
+    },
+    "studio": {
+      "title": "The Studio",
+      "subtitle": "Muthaiga North Rd, Nairobi · Open 24 hours."
+    },
+    "reviews": {
+      "title": "Reviews",
+      "subtitle": "5.0★ from 20 Google reviews."
+    },
+    "about": {
+      "title": "About",
+      "subtitle": "A creative production house in Muthaiga."
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "Tell us about your event."
+    },
+    "quote": {
+      "title": "Book a shoot",
+      "subtitle": "Tell us about your event and we'll reply within the hour."
+    }
+  },
+  "footer": {
+    "tagline": "Your Event, Our Masterpiece.",
+    "contact": "Contact",
+    "hours": "Hours",
+    "address": "Address",
+    "follow": "Follow us",
+    "quickLinks": "Explore",
+    "rights": "All rights reserved.",
+    "madeIn": "Muthaiga, Nairobi · Open 24 hours"
+  }
+}
